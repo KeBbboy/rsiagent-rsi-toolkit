@@ -1,0 +1,21 @@
+{
+  "name": "@kebbboy/rsiagent",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "RSIAgent exploration and frozen memory for PenguinHarness.",
+  "author": "KeBbboy",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KeBbboy/rsiagent-rsi-toolkit.git"
+  },
+  "files": ["ifaces.json", "icon.svg", "skills/rsiagent/SKILL.md", "skills/rsiagent/scripts/*.py"],
+  "scripts": {
+    "build": "penguin-gen-ifaces --project tsconfig.json --out ifaces.json",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@prismshadow/penguin-core": "0.2.20",
+    "typescript": "5.9.3"
+  }
+}
